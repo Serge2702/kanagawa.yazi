@@ -44,16 +44,16 @@ current = { reversed = true }
 preview = { reversed = true }
 
 [tabs]
-active = { fg = "#1f1f28", bg = "#c0a36e" }
-inactive = { fg = "#c0a36e", bg = "#2a2a37" }
+active = { fg = "#1f1f28", bg = "#76946a" }
+inactive = { fg = "#76946a", bg = "#2a2a37" }
 
 sep_inner = { open = "", close = "" }
 sep_outer = { open = "", close = "" }
 
 
 [mode]
-normal_main = { fg = "#1f1f28", bg = "#c0a36e" }
-normal_alt = { fg = "#c0a36e", bg = "#2a2a37" }
+normal_main = { fg = "#1f1f28", bg = "#76946a" }
+normal_alt = { fg = "#76946a", bg = "#2a2a37" }
 select_main = { fg = "#1f1f28", bg = "#957fb8" }
 select_alt = { fg = "#957fb8", bg = "#2a2a37" }
 unset_main = { fg = "#1f1f28", bg = "#e6c384" }
@@ -65,7 +65,7 @@ sep_left = { open = "", close = "" }
 sep_right = { open = "", close = "" }
 overall = { fg = "#c8c093", bg = "#16161d" }
 
-progress_label = { fg = "#c0a36e", bold = true }
+progress_label = { fg = "#76946a", bold = true }
 progress_normal = { fg = "#2a2a37", bg = "#1f1f28" }
 progress_error = { fg = "#2a2a37", bg = "#1f1f28" }
 
@@ -140,26 +140,26 @@ rules = [
 
     # fallback
     { url = "*", fg = "#dcd7ba" },
-    { url = "*/", fg = "#c0a36e" },
+    { url = "*/", fg = "#76946a" },
 ]
 
 [icon]
 prepend_conds = [
-    { if = "dir", text = "", fg = "#c0a36e"}
+    { if = "dir", text = "", fg = "#76946a"}
 ]
 prepend_dirs = [
-    { name = ".config", text = "", fg = "#c0a36e" },
-    { name = ".git", text = "", fg = "#c0a36e" },
-    { name = ".github", text = "", fg = "#c0a36e" },
-    { name = ".npm", text = "", fg = "#c0a36e" },
-    { name = "Desktop", text = "", fg = "#c0a36e" },
-    { name = "Development", text = "", fg = "#c0a36e" },
-    { name = "Documents", text = "", fg = "#c0a36e" },
-    { name = "Downloads", text = "", fg = "#c0a36e" },
-    { name = "Library", text = "", fg = "#c0a36e" },
-    { name = "Movies", text = "", fg = "#c0a36e" },
-    { name = "Music", text = "󰝚", fg = "#c0a36e" },
-    { name = "Pictures", text = "", fg = "#c0a36e" },
-    { name = "Public", text = "", fg = "#c0a36e" },
-    { name = "Videos", text = "", fg = "#c0a36e" },
+    { name = ".config", text = "", fg = "#76946a" },
+    { name = ".git", text = "", fg = "#76946a" },
+    { name = ".github", text = "", fg = "#76946a" },
+    { name = ".npm", text = "", fg = "#76946a" },
+    { name = "Desktop", text = "", fg = "#76946a" },
+    { name = "Development", text = "", fg = "#76946a" },
+    { name = "Documents", text = "󱔘", fg = "#76946a" },
+    { name = "Downloads", text = "", fg = "#76946a" },
+    { name = "Library", text = "", fg = "#76946a" },
+    { name = "Movies", text = "", fg = "#76946a" },
+    { name = "Music", text = "󰝚", fg = "#76946a" },
+    { name = "Pictures", text = "", fg = "#76946a" },
+    { name = "Public", text = "", fg = "#76946a" },
+    { name = "Videos", text = "", fg = "#76946a" },
 ]
